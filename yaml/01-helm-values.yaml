@@ -1,0 +1,7 @@
+crds:
+  enabled: true
+installCRDs: false
+namespace: kubernetes-crt-mgr
+replicaCount: 3
+prometheus:
+  enabled: false
